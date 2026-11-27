@@ -1,23 +1,36 @@
-# Soroban Project
+# ClassFund
 
-## Project Structure
+## Project Description
 
-This repository uses the recommended structure for a Soroban project:
+ClassFund is a smart contract built on Stellar Soroban using Rust. It helps students manage class funds transparently by recording contributions and expenses on the blockchain.
 
-```text
-.
-├── contracts
-│   └── hello_world
-│       ├── src
-│       │   ├── lib.rs
-│       │   └── test.rs
-│       └── Cargo.toml
-├── Cargo.toml
-├── AGENTS.md
-└── README.md
-```
+## Project Vision
 
-- New Soroban contracts can be put in `contracts`, each in their own directory. There is already a `hello_world` contract in there to get you started.
-- If you initialized this project with any other example contracts via `--with-example`, those contracts will be in the `contracts` directory as well.
-- Contracts should have their own `Cargo.toml` files that rely on the top-level `Cargo.toml` workspace for their dependencies.
-- Frontend libraries can be added to the top-level directory as well. If you initialized this project with a frontend template via `--frontend-template` you will have those files already included.
+The project aims to replace traditional Excel-based class fund management with a transparent blockchain-based system. Students can check fund information and transaction history without depending on the class leader.
+
+## Key Features
+
+- Create a class fund with a name and target amount.
+- Allow members to record their own contributions.
+- Allow only the class leader to record expenses with a reason.
+- Prevent expenses from exceeding the available balance.
+- View total income, total expenses and fund balance.
+- View individual contributions and transaction history.
+
+## Future Scope
+
+- Develop a user-friendly web interface.
+- Connect Stellar wallets.
+- Add member management and payment verification.
+- Provide financial reports for students.
+
+## Contract Detail
+
+- Network: Stellar Testnet
+- Language: Rust
+- SDK: Soroban SDK 29
+- Contract ID: CDZ5GFRA7ZERZGBNMTS6CG4P7T5TLBQHGGFHCCKEAOLENXI6JSFDNXSY
+
+[View Contract on Stellar Expert](https://stellar.expert/explorer/testnet/contract/CDZ5GFRA7ZERZGBNMTS6CG4P7T5TLBQHGGFHCCKEAOLENXI6JSFDNXSY)
+
+![ClassFund Deployment](image.png)
